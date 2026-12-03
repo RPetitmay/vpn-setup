@@ -84,5 +84,3 @@ This tutorial outlines the installation, setup and usage of the vpn software cal
     Observe whether the displayed language, URL, or site content differs based on the location of your selected VPN server.
   </li>
 </ol>
-
-<h2>Conclusion</h2>
